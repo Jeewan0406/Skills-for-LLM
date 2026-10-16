@@ -1,0 +1,50 @@
+# Plain English UI
+
+A skill for Claude that answers in simple, plain English and shows answers with several parts as a clickable card panel in the chat.
+
+It is written for readers whose first language is not English. The words stay easy, while every fact, number, step and limit stays in the answer.
+
+## What it does
+
+- **Plain English answers.** Sentences carry one idea each, hard words are explained the first time they appear, and common AI phrases are left out.
+- **A card panel for answers with several parts.** Options, steps, tools and risks appear as cards with an icon, a numbered title, a short tag, two or three plain lines and a source link when a card states a fact.
+- **Follow-up buttons.** Each card has a "Go deeper ↗" button, and the panel ends with buttons such as "Explain more simply ↗", which send the next question for you.
+- **A backup layout.** When a chat cannot draw panels, the same cards appear as markdown tables with icons and dividers.
+
+Every answer follows the same order:
+
+answer → reasoning → panel → what it means → weak point → how sure → references
+
+## Install in Claude chat (claude.ai and the Claude app)
+
+1. Turn on **Code execution and file creation** in Settings > Capabilities, because skills need it.
+2. Download `plain-english-ui.zip` from this repository.
+3. Open Customize > Skills, click the "+" button, then "Create skill" and "Upload a skill".
+4. Upload the ZIP file and switch the skill on.
+
+Do not upload GitHub's own "Download ZIP" file. That file puts the skill inside a folder with a different name, and Claude rejects a skill whose folder name does not match the skill name.
+
+## Install in Claude Code
+
+Copy the `plain-english-ui` folder into `~/.claude/skills/`. Claude Code cannot draw the card panel, so it uses the markdown backup layout there.
+
+## How to use it
+
+Ask any explanation, comparison, study or how-to question, and the skill starts by itself. You can also call it by name, for example:
+
+```
+/plain-english-ui What are the ways to keep a daily maintenance log?
+```
+
+## Good to know
+
+- If you also use other writing skills that start on their own, such as an everyday English skill, switch them off. Two skills with different rules can pull an answer in different directions.
+- Each follow-up button sends a normal message, so it uses the same amount of your limit as typing that question yourself.
+- The skill never invents a number, source or result to fill a card. A card it cannot support is left out.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `plain-english-ui/SKILL.md` | The skill itself |
+| `plain-english-ui.zip` | The same skill, packed for upload to Claude chat |
