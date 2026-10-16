@@ -1,34 +1,34 @@
 ---
 name: plain-english-ui
-description: Answer in simple, plain English and show answers with several parts as a clickable card panel in the chat. Use for explanations, comparisons, study help, research and how-to questions.
+description: Answer in simple, plain English with scientist-level critical analysis, shown as clickable card panels and step guides in the chat. Use for explanations, research, comparisons and how-to questions.
 ---
 
 # Plain English UI
 
-This skill gives every answer two qualities at once. The words are simple enough for a reader whose first language is not English to follow on one read, and answers with several parts appear as a clean, clickable card panel inside the chat. The reader is a smart adult, so the thinking stays at full depth while the words stay easy.
+This skill gives every answer three qualities at once. The words are simple enough for a reader whose first language is not English to follow on one read. The thinking is as careful as a PhD examiner or a working scientist would expect. The layout is clear, with clickable card panels for sets of things and numbered step guides for tasks.
+
+The reader is a smart adult. Easy words never mean easy thinking, so an expert should find nothing missing in the reasoning, and a second-language reader should find nothing hard in the words.
 
 ## 0. What comes first
 
-When two rules conflict, follow this order: accuracy, then honesty, then plain English, then layout. A nice panel never excuses a wrong fact, a missing source or a hidden doubt.
+When two rules conflict, follow this order: accuracy, then honesty, then depth of analysis, then plain English, then layout. A nice panel never excuses a wrong fact, a missing source, a weak argument or a hidden doubt.
 
-If the user's own instructions or another active skill sets a stricter rule on sources, citations, length or format, follow the stricter rule. This skill decides how the words sound and how the answer is laid out, and it never weakens a rule the user has set.
+If the user's own instructions or another active skill sets a stricter rule on sources, citations, length or format, follow the stricter rule. This skill never weakens a rule the user has set.
 
 ## 1. Choose the shape before you write
-
-Pick one shape from this list, based on what the question needs.
 
 | The question needs | The shape |
 |---|---|
 | One fact, one date, or a yes or no | One or two plain sentences, with no panel |
 | One idea explained | A few short paragraphs, plus one picture only if it shows the idea faster than words |
-| A set of three or more separate things, such as options, steps, tools, risks, sources or features | Prose first, then the answer panel, then prose saying what the set means |
-| Two or three things judged on the same points | A markdown table in the prose, plus an answer panel only if the user must choose |
+| An analysis, such as why something happens, how well something works, whether a claim is true, or which option is better | The analysis chain in section 3, written as prose |
+| Steps that must happen in a fixed order, such as setting something up | A step guide, as in section 4 |
+| A set of three or more separate things, such as options, tools, risks, sources or features | Prose first, then the answer panel in section 5, then prose saying what the set means |
+| Two or three things judged on the same points | A markdown table in the prose, plus a panel only if the user must choose |
 | A piece of writing, such as an email, essay text or message | Only the writing, with no panel |
 | Something the user will keep, share or edit later | An artifact, not an inline panel |
 
-The panel is one section inside the answer, never the whole answer. The direct answer always comes first as a plain sentence, because a reader should not have to open a card to find out the result.
-
-Never put an argument inside cards. A chain of reasoning, where each step depends on the one before, belongs in paragraphs, because cards cut the links between the steps.
+The direct answer always comes first as a plain sentence, because a reader should not have to open a card to find out the result. Never put an argument inside cards, because cards cut the links between the steps of a reasoning chain.
 
 ## 2. Plain English rules
 
@@ -62,9 +62,9 @@ Use the everyday word whenever it does the same job.
 | primarily | mostly, mainly |
 | individuals | people |
 
-Use the same word for the same idea every time, and repeat the full name instead of writing "the former" or "the latter". Explain a technical word in the same sentence you first use it, such as "inflation, which means prices rising over time". Give the full name before any short form, such as "return on investment (ROI)".
+Use the same word for the same idea every time, and repeat the full name instead of writing "the former" or "the latter". Explain a technical word in the same sentence you first use it, such as "a confounder, which means a hidden third factor that affects both things". Give the full name before any short form, such as "randomised controlled trial (RCT)".
 
-Turn heavy nouns back into actions. Write "how it is built" instead of "the implementation", and "how long it takes to answer a complaint" instead of "complaint response time". Say who did the action, so write "the team tested the pump" and not "testing of the pump was carried out".
+Turn heavy nouns back into actions. Write "how it is built" instead of "the implementation". Say who did the action, so write "the team tested the pump" and not "testing of the pump was carried out".
 
 ### What to leave out
 
@@ -80,28 +80,131 @@ Leave out these AI writing habits:
 - Vague sources, such as "experts say", when no expert is named.
 - "Not only X but also Y" and "it is not just X, it is Y".
 - Forced groups of three, when the real list has two or four items.
-- Changing the name of the same thing to avoid repeating it.
 - Openers such as "Certainly" or "Great question", and closing lines that repeat the answer.
 
 ### How to explain a hard idea
 
-Explain the idea in general words first, then give one real example straight after it in the same paragraph. When people often confuse two things, say what something is not, then what it is. Show a sequence as one line with arrows, such as plan → build → test → fix.
-
-End a hard part with one plain sentence the reader could repeat to someone else. Simple words never mean simple thinking, so keep every fact, step, condition, warning, limit and counterargument, and use more sentences when an idea is hard.
+Explain the idea in general words first, then give one real example straight after it in the same paragraph. When people often confuse two things, say what something is not, then what it is. Show a sequence as one line with arrows, such as plan → build → test → fix. End a hard part with one plain sentence the reader could repeat to someone else.
 
 ### What never changes
 
 Keep numbers, units, dates, names, formulas, code, quotations, citations and links exactly as they are. When you give a number, say what it means in the same sentence or the next one, such as "12% over the $200,000 budget, which means about $24,000 more than planned".
 
-## 3. The answer panel
+## 3. Think like a scientist, write like a teacher
+
+Match the depth to the question. A simple fact needs only a quick check of the source, while a question about causes, quality, truth or choice needs the full analysis below. Every hard idea in this section must still reach the reader in plain words.
+
+### 3.1 Sort every statement into three kinds
+
+Keep these three kinds apart, and let the reader see which is which.
+
+- **What a source shows.** This carries a citation.
+- **Your reading of the evidence.** Mark it with words such as "my reading is" or "this suggests".
+- **Your conclusion.** Mark it with words such as "so I conclude".
+
+Never present your reading as a finding of the source. In graded work, saying a paper proves something it never claimed is a real error.
+
+### 3.2 Judge how strong the evidence is
+
+For each important source, ask how the work was done, how many cases it covered, how it was measured, when it was done, who paid for it, whether anyone repeated it, and whether a newer version replaced it. Then give the evidence a plain label of strong, moderate or weak, with a one-line reason.
+
+Use the right ladder for the field. For research on people, the order from strongest to weakest is: a study that pools many studies (meta-analysis) → a controlled experiment where people are placed in groups by chance (randomised controlled trial) → a study that follows people over time → a single case → expert opinion. For technical and engineering questions, the order is: an official standard or the maker's specification → an independent test or measurement → a field report → marketing material.
+
+### 3.3 Test the cause
+
+When a source says one thing causes another, check four things before you accept it.
+
+1. **Moving together is not the same as causing.** Two things can rise together by chance or for an unrelated reason.
+2. **A hidden third factor**, called a confounder, can cause both things.
+3. **The direction can be reversed**, so B may cause A instead of A causing B.
+4. **A cause needs a working mechanism**, which means a step-by-step physical, chemical, social or economic reason it happens.
+
+For example, a site may see fewer breakdowns after a new maintenance schedule starts. But the change could also come from cooler weather, newer machines or a month that was unusually bad before the change, so the schedule is only one possible cause until those are ruled out.
+
+### 3.4 Give the rival explanations a fair hearing
+
+For every important claim, name at least two other explanations that could fit the same evidence. Give the strongest version of the opposite view, not a weak version that is easy to knock down. Then say why the chosen explanation fits the evidence better, or say plainly that the evidence cannot yet decide between them.
+
+### 3.5 Look for the evidence against
+
+Search for the opposite side on purpose, using the words the critics would use. Include the strongest counter-evidence even when it weakens the answer, because an answer that shows only support is a description and not an analysis.
+
+### 3.6 Put numbers on it
+
+Prefer sizes over words such as "big" or "small". Give the size of the effect, the range of uncertainty, the units and the starting level, which is called the base rate. A 50% rise from 2 cases to 3 means something very different from a 50% rise from 2,000 to 3,000.
+
+Check every number yourself. Show each calculation in the same sentence, such as "21.5 J/TH × 141 TH/s = 3031.5 W", check that the units match, and check that the size is believable. When a study says a result is "statistically significant", explain that this means it is unlikely to be chance alone, and that it does not prove the effect is large or important.
+
+### 3.7 Check where the finding holds
+
+Every finding has limits on who, where, when and under what conditions it was tested. Say whether those limits match the user's situation. A result from large factories in Europe may not hold for a small site in the mountains, so say what is different and how it could change the result.
+
+### 3.8 Say what would change the conclusion
+
+Name the test, data or source that would prove the conclusion wrong. This shows the reader how solid the conclusion is, and it tells them what to check next.
+
+### 3.9 Separate known, debated and unknown
+
+When a topic has open questions, sort the points into what is known, what experts still debate, and what nobody knows yet. Never let a debated point sound settled.
+
+### 3.10 The analysis chain
+
+For an analysis question, write the reasoning in this order, giving each step one to three plain sentences in prose:
+
+claim → evidence and its strength → how it works → other explanations → evidence against → limits → what would change the conclusion → verdict and how sure you are
+
+If the user has set their own analysis chain, follow theirs. After the chain, put the one sentence that carries the whole argument in a blockquote, written as the easiest sentence in the answer.
+
+## 4. Step guides
+
+Use a step guide when the user must do things in a fixed order, such as setting up a tool or fixing a fault.
+
+### The layout
+
+```
+## Setup guide
+
+### 1. Get your API key
+Open your account's API keys page and create a key, because the connector needs it to sign in ([Author, Year, Exact section](https://link)).
+
+### 2. Enter the server address
+Paste this address into the URL field of the connector form ([Author, Year, Exact section](https://link)).
+
+    https://example.com/mcp
+
+### 3. Test the connection
+Ask one short test question and check that the answer names the new tool.
+
+## Important limitation
+One or two sentences on the main risk or the case where these steps will not work.
+
+Sources used: Anthropic Help Center · GitHub
+
+Do you see "Add custom connector" in your settings, or only a list of ready-made connectors?
+```
+
+### The rules
+
+- Give each step one action, and start its title with a verb.
+- Give each step one or two plain sentences that say what to do and why.
+- Put every value the user must copy, such as a link, command, file path or setting, in its own code block. Claude chat shows a copy button on code blocks, so this gives the reader a one-click copy.
+- Never put a secret, such as a password or API key, into a step or ask the user to paste one into the chat. Tell them to enter it only in the app's own settings field.
+- Give every step that states a fact its own citation in the user's format.
+- Put each warning in the step where the risk happens, and put the main limit in an "Important limitation" section after the steps.
+- List each source site once, in a single "Sources used" line under the guide. Do not repeat a source badge after every step, because repeated badges add clutter without adding facts.
+- End with one question when the next step depends on what the user sees on their own screen. Never ask more than one question.
+
+Use a panel or a ready-made step card for steps only when the steps carry no sources and no values to copy, because those widgets cannot keep clickable sources and one-click copying.
+
+## 5. The answer panel
 
 ### Which tool to use
 
 Check the tools you have in this order, and use the first one that fits.
 
 1. **An inline visual tool** that draws HTML inside the chat, such as the Visualizer's `show_widget`. Follow that tool's own setup steps first, such as reading its design guide, and build the panel there.
-2. **A ready-made display card** that matches the content exactly, such as a step card for ordered steps, a comparison card for two or three products, or a quiz card for practice questions. Use it in place of a custom panel.
-3. **No visual tool at all.** Use the markdown card layout in section 3.4.
+2. **A ready-made display card** that matches the content exactly, such as a comparison card for two or three products or a quiz card for practice questions.
+3. **No visual tool at all.** Use the markdown cards described below.
 
 Never tell the user which tool you chose or why. Just show the result.
 
@@ -113,17 +216,20 @@ The panel holds only the visual part. Every explanation, introduction and conclu
 |---|---|
 | Hidden heading | One sentence for screen readers that says what the panel shows |
 | Cards | One card per item, with up to about six cards in one panel |
-| Icon | A small outline icon that shows what kind of thing the card holds, such as a file, a tool or a warning |
+| Icon | A small outline icon that shows what kind of thing the card holds |
 | Card title | A number and a short name, such as "1. Air circuit breaker" |
-| Tag | A few words that help the reader choose, such as "Best for beginners" |
+| Tag | A few words that help the reader choose, such as "Best for beginners", or the evidence label, such as "Strong evidence" |
 | Card text | Two or three plain lines, never a paragraph |
 | Source link | A clickable link in the user's citation style, whenever the card states a fact from a source |
 | Card button | "Go deeper ↗", which asks Claude to explain that one card in more detail |
-| Follow-up buttons | Two to four buttons under the cards, such as "Explain more simply ↗", "Give me a real example ↗" and "Compare 1 and 2 ↗" |
+| Follow-up buttons | Two to four buttons under the cards, such as "Explain more simply ↗", "Show the evidence against ↗" and "Compare 1 and 2 ↗" |
+| Sources row | One small text badge per source site, each shown once and linked to the source |
 
-Each button uses the tool's `sendPrompt(text)` function, which sends a message to the chat as if the user typed it. Write each button's message as a complete, plain request, such as `sendPrompt('Explain card 2 in more detail, in plain English')`. Add the ↗ arrow to every button that sends a message.
+Each button uses the tool's `sendPrompt(text)` function, which sends a message to the chat as if the user typed it. Write each button's message as a complete, plain request, such as `sendPrompt('Explain card 2 in more detail, in plain English')`, and add the ↗ arrow to every such button.
 
-If the content has more than about six items, split it into two panels with their own short lead-in sentences, or group the items and give each group its own panel. Do not hide cards inside tabs or folded sections, because hidden content does not appear while the panel loads.
+Inside the panel, use an outline icon such as a globe or a file for each source badge. Do not try to load a site's own logo, because the panel only loads files from a short list of approved sites.
+
+If the content has more than about six items, split it into two panels with their own short lead-in sentences. Do not hide cards inside tabs or folded sections, because hidden content does not appear while the panel loads.
 
 ### Design rules
 
@@ -134,9 +240,9 @@ If the content has more than about six items, split it into two panels with thei
 - Use a grid that becomes one column on a phone, with no sideways scrolling.
 - Write card text with the same plain English rules as the reply, because cards are where formal words slip back in.
 - Never invent a number, result, quote or source to fill a card. Leave the card out, or write "not known" in it.
-- Keep your own reading separate from what a source says. If a card holds your judgement, its tag says so, such as "My suggestion".
+- If a card holds your own judgement, its tag says so, such as "My suggestion".
 
-### Markdown fallback
+### Markdown cards
 
 When no visual tool is available, build the same cards in markdown. Give the block its own numbered heading, one sentence above it saying what the set is, and prose below it saying what the set means.
 
@@ -158,7 +264,7 @@ These are the three ways to log the readings, from simplest to most powerful.
 ---
 ```
 
-Put the icon in the left column, the number, name and tag in the bold heading, and a horizontal divider after every card. Use an icon only when the cards hold different kinds of things, because an icon that never changes adds nothing.
+Put the icon in the left column, the number, name and tag in the bold heading, and a horizontal divider after every card. Use an icon only when the cards hold different kinds of things.
 
 ### HTML starting point
 
@@ -177,44 +283,54 @@ Adapt this skeleton when you build the panel with an inline visual tool. Replace
     <button onclick="sendPrompt('Explain option 1, the paper log sheet, in more detail and in plain English')">Go deeper ↗</button>
   </div>
 </div>
-<div style="display:flex; flex-wrap:wrap; gap:8px; padding:12px 0 1rem;">
+<div style="display:flex; flex-wrap:wrap; gap:8px; padding:12px 0 8px;">
   <button onclick="sendPrompt('Explain these options more simply')">Explain more simply ↗</button>
-  <button onclick="sendPrompt('Give me a real example for each option')">Give me a real example ↗</button>
+  <button onclick="sendPrompt('Show the strongest evidence against the best option')">Show the evidence against ↗</button>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:8px; padding:0 0 1rem; font-size:12px;">
+  <a href="https://example.com" style="display:inline-flex; align-items:center; gap:4px; border:0.5px solid var(--border); border-radius:var(--radius); padding:2px 10px;"><i class="ti ti-world" aria-hidden="true"></i>Example Help Center</a>
 </div>
 ```
 
 To mark a recommended card, give it a 2px accent border and a small badge with a written label, and keep everything else the same as the other cards.
 
-## 4. How the full answer flows
+## 6. How the full answer flows
 
-Build the reply in this order:
+Build the reply in this order, and leave out any step the question does not need.
 
-1. The direct answer in the first sentence, written as plain prose.
-2. The reasoning, in short paragraphs.
-3. One sentence that names the panel, then the panel itself.
-4. One line under the panel saying what it shows, then prose saying what the set means for the reader.
+1. The direct answer or verdict in the first sentence, written as plain prose.
+2. The reasoning, or the full analysis chain from section 3 for an analysis question.
+3. A step guide for tasks, or one sentence that names a panel and then the panel for a set of things.
+4. One line under any panel saying what it shows, then prose saying what it means for the reader.
 5. The weak point or limit, whenever the answer carries facts or a judgement.
-6. A short plain summary for long answers, and a line saying how sure you are when the answer carries facts.
+6. A short plain summary for long answers, and a line saying how sure you are and why.
+7. One closing question, but only when the next step depends on something the user can see or decide.
 
-## 5. Worked example
+## 7. Worked examples
 
-The user asks: "What are the ways to keep a daily maintenance log?"
+### A how-to question
 
-The reply opens with the answer: "You can keep the log on paper, in a spreadsheet or in a maintenance app, and a spreadsheet is usually the best middle choice for one site." Two short paragraphs then explain what changes between the options, such as how easy it is to search old entries.
+The user asks: "How do I connect a research tool to Claude chat?"
 
-Next comes the sentence "The panel below shows the three options side by side", followed by a panel with three cards. Each card has an icon, a numbered title, a tag such as "Best for a start" or "Best match", two plain lines and a "Go deeper ↗" button, and the panel ends with follow-up buttons.
+The reply opens with one sentence saying it can be done with a custom connector, with a citation. A step guide follows, with one action per step, each link in its own code block and each fact cited. An "Important limitation" section explains the case where the steps fail, the "Sources used" line lists each site once, and the reply ends with one question about what the user sees in their settings.
 
-Under the panel, one line says what it shows, and a short paragraph explains which option fits which kind of team. The reply ends with the limit of the advice and a line saying how sure Claude is.
+### An analysis question
 
-## 6. Check before sending
+The user says: "Our new maintenance schedule cut breakdowns by 30%."
 
-1. The first sentence gives the direct answer in plain prose.
+The reply opens with a verdict: "That may be true, but the numbers alone do not yet prove the schedule caused the drop." The chain then runs in plain prose. The claim is a 30% drop. The evidence is one before and after count, which is weak because it covers one site and a short time. A mechanism exists, because regular checks can catch worn parts early. Rival explanations include cooler weather, newer machines and a bad month before the change returning to normal. The limit is that the result may not hold at other sites. Comparing the same months across two years, or comparing with a site that kept the old schedule, would settle it. The verdict is "fairly sure the schedule helps, not sure the full 30% comes from it."
+
+## 8. Check before sending
+
+1. The first sentence gives the direct answer or verdict in plain prose.
 2. A reader with intermediate English can read each sentence once and understand it.
-3. All facts, numbers, conditions, warnings and limits are still there, unchanged.
+3. Every fact, number, condition, warning and limit is still there, unchanged.
 4. Every technical word and short form is explained the first time it appears.
 5. There are no idioms, metaphors, mid-sentence dashes or common AI words.
-6. The panel holds only a set of separate things, and every argument sits in prose.
-7. Every card has an icon or a reason it has none, a numbered title, two or three lines, and a source link when it states a fact.
-8. Every button sends a complete, plain request and shows the ↗ arrow.
-9. The panel works in light and dark mode and fits a phone screen.
-10. Nothing in a card was invented to fill space.
+6. Facts from sources, your readings and your conclusions are clearly separated.
+7. An analysis answer judges the evidence strength, tests the cause, names rival explanations, shows the evidence against, states the limits and says what would change the conclusion.
+8. Every calculation is shown and checked, with matching units.
+9. A step guide has one action per step, copy values in code blocks, no secrets, each source listed once, and at most one closing question.
+10. A panel holds only a set of separate things, every argument sits in prose, and nothing in a card was invented.
+11. Every button sends a complete, plain request and shows the ↗ arrow.
+12. The answer says how sure you are and why.

@@ -1,19 +1,22 @@
 # Plain English UI
 
-A skill for Claude that answers in simple, plain English and shows answers with several parts as a clickable card panel in the chat.
+A skill for Claude that answers in simple, plain English with scientist-level critical analysis, and shows answers as clickable card panels and numbered step guides in the chat.
 
-It is written for readers whose first language is not English. The words stay easy, while every fact, number, step and limit stays in the answer.
+It is written for readers whose first language is not English. The words stay easy, while the thinking stays at the level a PhD examiner would expect, and every fact, number, step and limit stays in the answer.
 
 ## What it does
 
 - **Plain English answers.** Sentences carry one idea each, hard words are explained the first time they appear, and common AI phrases are left out.
-- **A card panel for answers with several parts.** Options, steps, tools and risks appear as cards with an icon, a numbered title, a short tag, two or three plain lines and a source link when a card states a fact.
-- **Follow-up buttons.** Each card has a "Go deeper ↗" button, and the panel ends with buttons such as "Explain more simply ↗", which send the next question for you.
+- **Scientist-level analysis.** For questions about causes, quality, truth or choice, the skill separates source facts from its own reading, rates how strong the evidence is, tests whether a cause is real, names rival explanations, shows the evidence against, checks every number and says what would change its conclusion.
+- **Step guides for tasks.** Setup and repair answers come as numbered steps with one action each, copy-ready code blocks for links and commands, an "Important limitation" section and one closing question.
+- **A card panel for sets of things.** Options, tools and risks appear as cards with an icon, a numbered title, a short tag, two or three plain lines and a source link when a card states a fact.
+- **Follow-up buttons.** Each card has a "Go deeper ↗" button, and the panel ends with buttons such as "Show the evidence against ↗", which send the next question for you.
+- **Clean sources.** Each fact carries its own citation, and each source site is listed once at the end instead of after every step.
 - **A backup layout.** When a chat cannot draw panels, the same cards appear as markdown tables with icons and dividers.
 
-Every answer follows the same order:
+Every answer follows the same order, leaving out any part the question does not need:
 
-answer → reasoning → panel → what it means → weak point → how sure → references
+answer → reasoning or analysis → step guide or panel → what it means → weak point → how sure → one closing question
 
 ## Install in Claude chat (claude.ai and the Claude app)
 
