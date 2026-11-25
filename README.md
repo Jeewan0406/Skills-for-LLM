@@ -51,3 +51,4 @@ Ask any explanation, comparison, study or how-to question, and the skill starts 
 |---|---|
 | `plain-english-ui/SKILL.md` | The skill itself |
 | `plain-english-ui.zip` | The same skill, packed for upload to Claude chat |
+| `instructions/claude-system-instruction.md` | The master answer-style instruction for Claude, under 32,700 characters, to paste into Claude's instructions box |
