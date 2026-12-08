@@ -45,9 +45,14 @@ Ask any explanation, comparison, study or how-to question, and the skill starts 
 - Each follow-up button sends a normal message, so it uses the same amount of your limit as typing that question yourself.
 - The skill never invents a number, source or result to fill a card. A card it cannot support is left out.
 
+## Claude answer-style instruction
+
+`claude-instruction/claude-system-instruction.md` is a full answer-style instruction for Claude's personal preferences (custom instructions) box. It covers coloured in-text citations with exact-spot links, a numbered APA 7 reference list with Location lines, honest verdicts with a one-line Checks score, plain English with university-level depth, and in-chat UI such as Rich Card View, stat tiles, step cards and diagrams matched to the idea. It is 32,752 characters, just under the 32,768-character limit, so any new rule needs a cut first.
+
 ## Files
 
 | File | What it is |
 |---|---|
 | `plain-english-ui/SKILL.md` | The skill itself |
 | `plain-english-ui.zip` | The same skill, packed for upload to Claude chat |
+| `claude-instruction/claude-system-instruction.md` | The answer-style instruction for Claude's custom instructions box |
